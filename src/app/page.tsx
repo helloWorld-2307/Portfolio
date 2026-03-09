@@ -192,7 +192,7 @@ export default function Home() {
 
       <main>
         {/* HERO SECTION */}
-        <section id="hero" className="min-h-screen flex items-center pt-24 pb-16">
+        <section id="hero" className="min-h-screen flex items-center pt-24 pb-8 md:pb-16">
           <div className="max-w-6xl mx-auto px-6 w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -232,20 +232,20 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/20 to-sky-500/20 rounded-full blur-3xl animate-pulse"></div>
               <div className="relative w-full h-full rounded-full border-8 border-white/50 dark:border-slate-800/50 shadow-2xl overflow-hidden bg-indigo-50 dark:bg-slate-800">
                 {/* Fallback pattern while profile loads */}
-                <Image src="/Passport.jpeg" alt="Prince Yaduwanshi" fill className="object-cover z-10" />
+                <Image src="/Passport_.png" alt="Prince Yaduwanshi" fill className="object-cover z-10" />
               </div>
             </motion.div>
           </div>
         </section>
 
         {/* ABOUT SECTION */}
-        <section id="about" className="py-12 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
+        <section id="about" className="py-10 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mb-12"
+              className="mb-8 lg:mb-12"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">About Me</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
@@ -255,7 +255,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="glass-card p-8 md:p-12 mb-12"
+              className="glass-card p-6 sm:p-8 md:p-12 mb-8 lg:mb-12"
             >
               <div className="w-16 h-16 bg-indigo-100 dark:bg-indigo-900/50 text-indigo-500 rounded-2xl flex items-center justify-center mb-6">
                 <Code size={32} />
@@ -287,13 +287,13 @@ export default function Home() {
         </section>
 
         {/* SKILLS SECTION */}
-        <section id="skills" className="py-12 lg:py-20">
+        <section id="skills" className="py-10 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mb-16"
+              className="mb-8 lg:mb-16"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">My Skills</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
@@ -344,13 +344,13 @@ export default function Home() {
         </section>
 
         {/* EXPERIENCE SECTION */}
-        <section id="experience" className="py-12 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
+        <section id="experience" className="py-10 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
           <div className="max-w-4xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mb-16"
+              className="mb-8 lg:mb-16"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Experience</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
@@ -401,13 +401,13 @@ export default function Home() {
         </section>
 
         {/* PROJECTS SECTION */}
-        <section id="projects" className="py-12 lg:py-20">
+        <section id="projects" className="py-10 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mb-16"
+              className="mb-8 lg:mb-16"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Selected Work</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
@@ -460,13 +460,13 @@ export default function Home() {
         </section>
 
         {/* EDUCATION SECTION */}
-        <section id="education" className="py-12 lg:py-20 bg-indigo-50/30 dark:bg-slate-900/30">
+        <section id="education" className="py-10 lg:py-20 bg-indigo-50/30 dark:bg-slate-900/30">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="mb-16"
+              className="mb-8 lg:mb-16"
             >
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Education & Training</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
@@ -525,7 +525,7 @@ export default function Home() {
         </section>
 
         {/* CONTACT SECTION */}
-        <section id="contact" className="py-12 lg:py-20">
+        <section id="contact" className="py-10 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -594,7 +594,7 @@ export default function Home() {
 
       <footer className="py-8 border-t border-slate-200 dark:border-slate-800 text-center">
         <p className="text-slate-500 dark:text-slate-400 text-sm">
-          Built with Next.js & Framer Motion. © 2026 Prince Yaduwanshi.
+          Turning ideas into reality, one line at a time. — Prince Yaduwanshi © 2026
         </p>
       </footer>
     </div>
