@@ -203,14 +203,14 @@ export default function Home() {
               <div className="inline-block px-4 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-semibold text-sm mb-6 border border-indigo-100 dark:border-indigo-800/50 mt-8 md:mt-0">
                 👋 Hello, I&apos;m
               </div>
-              <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-4 text-slate-900 dark:text-white">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-tight mb-4 text-slate-900 dark:text-white">
                 Prince <br />
                 <span className="text-gradient">Yaduwanshi</span>
               </h1>
-              <h2 className="text-xl md:text-2xl text-slate-600 dark:text-slate-400 font-medium mb-6">
+              <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-slate-600 dark:text-slate-400 font-medium mb-6">
                 Full Stack & MERN Developer
               </h2>
-              <p className="text-slate-600 dark:text-slate-300 text-lg leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
+              <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
                 Detail-oriented developer passionate about building efficient, scalable web applications using modern technologies to drive innovation and success.
               </p>
               <div className="flex flex-wrap gap-4 justify-center md:justify-start">
@@ -227,7 +227,7 @@ export default function Home() {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1, type: "spring" }}
-              className="relative w-72 h-72 md:w-96 md:h-96"
+              className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 xl:w-[450px] xl:h-[450px]"
             >
               <div className="absolute inset-0 bg-gradient-to-tr from-indigo-500/20 to-sky-500/20 rounded-full blur-3xl animate-pulse"></div>
               <div className="relative w-full h-full rounded-full border-8 border-white/50 dark:border-slate-800/50 shadow-2xl overflow-hidden bg-indigo-50 dark:bg-slate-800">
@@ -247,7 +247,7 @@ export default function Home() {
               viewport={{ once: true }}
               className="mb-12"
             >
-              <h2 className="text-3xl md:text-4xl font-bold mb-2">About Me</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">About Me</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
             </motion.div>
 
@@ -260,11 +260,11 @@ export default function Home() {
               <div className="w-16 h-16 bg-indigo-100 dark:bg-indigo-900/50 text-indigo-500 rounded-2xl flex items-center justify-center mb-6">
                 <Code size={32} />
               </div>
-              <p className="text-lg md:text-xl text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
+              <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-slate-700 dark:text-slate-300 leading-relaxed max-w-4xl">
                 Motivated and detail-oriented MERN Stack Developer seeking an opportunity to contribute technical skills in full-stack development. Passionate about building highly interactive, beautiful, and performant web applications and continuously learning new technologies.
               </p>
 
-              <div className="mt-8 pt-8 border-t border-slate-200 dark:border-slate-700/50 grid grid-cols-2 md:grid-cols-4 gap-6">
+              <div className="mt-8 pt-8 border-t border-slate-200 dark:border-slate-700/50 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 font-bold">Location</p>
                   <p className="mt-1 font-medium">Indore, India</p>
@@ -295,11 +295,11 @@ export default function Home() {
               viewport={{ once: true }}
               className="mb-16"
             >
-              <h2 className="text-3xl md:text-4xl font-bold mb-2">My Skills</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">My Skills</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
             </motion.div>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
                 {
                   title: "Languages", icon: <Code />,
@@ -352,7 +352,7 @@ export default function Home() {
               viewport={{ once: true }}
               className="mb-16"
             >
-              <h2 className="text-3xl md:text-4xl font-bold mb-2">Experience</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Experience</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
             </motion.div>
 
@@ -409,11 +409,11 @@ export default function Home() {
               viewport={{ once: true }}
               className="mb-16"
             >
-              <h2 className="text-3xl md:text-4xl font-bold mb-2">Selected Work</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Selected Work</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
             </motion.div>
 
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
                 {
                   title: "E-Commerce Website",
@@ -468,11 +468,11 @@ export default function Home() {
               viewport={{ once: true }}
               className="mb-16"
             >
-              <h2 className="text-3xl md:text-4xl font-bold mb-2">Education & Training</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2">Education & Training</h2>
               <div className="w-16 h-1.5 bg-gradient-to-r from-indigo-500 to-sky-500 rounded-full"></div>
             </motion.div>
 
-            <div className="grid md:grid-cols-2 gap-12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
               <div>
                 <h3 className="flex items-center space-x-3 text-2xl font-bold mb-8 text-slate-800 dark:text-white">
                   <GraduationCap className="text-indigo-500" /> <span>Academic</span>
@@ -536,8 +536,8 @@ export default function Home() {
               <div className="grid md:grid-cols-5 h-full">
                 <div className="md:col-span-2 bg-indigo-500 p-10 text-white flex flex-col justify-between">
                   <div>
-                    <h2 className="text-3xl font-bold mb-4 font-['Plus_Jakarta_Sans']">Let&apos;s Connect</h2>
-                    <p className="opacity-80 mb-8 max-w-sm text-sm leading-relaxed">
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 font-['Plus_Jakarta_Sans']">Let&apos;s Connect</h2>
+                    <p className="opacity-80 mb-8 max-w-sm text-sm sm:text-base leading-relaxed">
                       I&apos;m currently looking for new opportunities. Whether you have a question or just want to say hi, I&apos;ll try my best to get back to you!
                     </p>
 
