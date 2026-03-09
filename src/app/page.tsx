@@ -208,7 +208,7 @@ export default function Home() {
                 <span className="text-gradient">Yaduwanshi</span>
               </h1>
               <h2 className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-slate-600 dark:text-slate-400 font-medium mb-6">
-                Full Stack & MERN Developer
+                Full Stack Developer
               </h2>
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
                 Detail-oriented developer passionate about building efficient, scalable web applications using modern technologies to drive innovation and success.
@@ -239,7 +239,7 @@ export default function Home() {
         </section>
 
         {/* ABOUT SECTION */}
-        <section id="about" className="py-24 bg-orange-50/50 dark:bg-slate-900/50">
+        <section id="about" className="py-12 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -287,7 +287,7 @@ export default function Home() {
         </section>
 
         {/* SKILLS SECTION */}
-        <section id="skills" className="py-24">
+        <section id="skills" className="py-12 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -344,7 +344,7 @@ export default function Home() {
         </section>
 
         {/* EXPERIENCE SECTION */}
-        <section id="experience" className="py-24 bg-orange-50/50 dark:bg-slate-900/50">
+        <section id="experience" className="py-12 lg:py-20 bg-orange-50/50 dark:bg-slate-900/50">
           <div className="max-w-4xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -401,7 +401,7 @@ export default function Home() {
         </section>
 
         {/* PROJECTS SECTION */}
-        <section id="projects" className="py-24">
+        <section id="projects" className="py-12 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -460,7 +460,7 @@ export default function Home() {
         </section>
 
         {/* EDUCATION SECTION */}
-        <section id="education" className="py-24 bg-indigo-50/30 dark:bg-slate-900/30">
+        <section id="education" className="py-12 lg:py-20 bg-indigo-50/30 dark:bg-slate-900/30">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -525,7 +525,7 @@ export default function Home() {
         </section>
 
         {/* CONTACT SECTION */}
-        <section id="contact" className="py-24">
+        <section id="contact" className="py-12 lg:py-20">
           <div className="max-w-6xl mx-auto px-6">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
