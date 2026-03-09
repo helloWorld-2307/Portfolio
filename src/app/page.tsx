@@ -534,7 +534,7 @@ export default function Home() {
               className="glass-card overflow-hidden"
             >
               <div className="grid md:grid-cols-5 h-full">
-                <div className="md:col-span-2 bg-indigo-500 p-10 text-white flex flex-col justify-between">
+                <div className="md:col-span-2 bg-indigo-500 p-6 sm:p-10 text-white flex flex-col justify-between">
                   <div>
                     <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 font-['Plus_Jakarta_Sans']">Let&apos;s Connect</h2>
                     <p className="opacity-80 mb-8 max-w-sm text-sm sm:text-base leading-relaxed">
@@ -543,25 +543,25 @@ export default function Home() {
 
                     <div className="space-y-6">
                       <a href="mailto:princeyadav1850@gmail.com" className="flex items-center space-x-4 hover:opacity-80 transition-opacity">
-                        <Mail className="opacity-70" /> <span>princeyadav1850@gmail.com</span>
+                        <Mail className="opacity-70 flex-shrink-0" /> <span className="break-all">princeyadav1850@gmail.com</span>
                       </a>
                       <a href="tel:8889108766" className="flex items-center space-x-4 hover:opacity-80 transition-opacity">
-                        <Phone className="opacity-70" /> <span>+91 8889108766</span>
+                        <Phone className="opacity-70 flex-shrink-0" /> <span>+91 8889108766</span>
                       </a>
                     </div>
                   </div>
 
-                  <div className="flex space-x-4 mt-12">
-                    <a href="https://linkedin.com/in/prince237" target="_blank" rel="noreferrer" className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors">
+                  <div className="flex space-x-4 mt-10 sm:mt-12">
+                    <a href="https://linkedin.com/in/prince237" target="_blank" rel="noreferrer" className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors flex-shrink-0">
                       <Linkedin size={18} />
                     </a>
-                    <a href="https://github.com/helloWorld-2307" target="_blank" className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors">
+                    <a href="https://github.com/helloWorld-2307" target="_blank" className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors flex-shrink-0">
                       <Github size={18} />
                     </a>
                   </div>
                 </div>
 
-                <div className="md:col-span-3 p-10">
+                <div className="md:col-span-3 p-6 sm:p-10">
                   <form onSubmit={handleSubmit(onSubmit)} className="space-y-6 flex flex-col h-full justify-center">
                     <div className="flex flex-col space-y-2">
                       <label className="text-sm font-bold text-slate-700 dark:text-slate-300 uppercase tracking-wider">Name</label>
