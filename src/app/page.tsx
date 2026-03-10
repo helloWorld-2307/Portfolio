@@ -22,6 +22,7 @@ import {
   Menu,
   X
 } from "lucide-react";
+import toast from 'react-hot-toast';
 
 export default function Home() {
   const [mounted, setMounted] = useState(false);
@@ -42,10 +43,12 @@ export default function Home() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(data),
       });
+      toast.success('Message sent successfully!');
       setSubmitted(true);
       reset({ name: '', email: '', message: '' }); // 👈 explicit reset with values
       setTimeout(() => setSubmitted(false), 4000); // hide success after 4s
     } catch (error) {
+      toast.error('Failed to send message. Please try again.');
       console.error(error);
     } finally {
       setIsSubmitting(false);
@@ -116,7 +119,7 @@ export default function Home() {
       <nav className={`fixed w-full z-40 transition-all duration-300 ${scrolled ? "py-4 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border-b border-gray-200 dark:border-slate-800" : "py-6 bg-transparent"}`}>
         <div className="max-w-6xl mx-auto px-6 flex justify-between items-center">
           <a href="#" className="text-2xl font-extrabold font-['Plus_Jakarta_Sans'] text-slate-900 dark:text-white">
-            Prince<span className="text-indigo-500">.</span>
+            Prince
           </a>
 
           <div className="hidden md:flex items-center space-x-8">
@@ -480,7 +483,7 @@ export default function Home() {
                 <div className="space-y-6">
                   <motion.div whileHover={{ y: -5 }} className="glass-card p-6">
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-lg">B.Tech in Computer Science</h4>
+                      <h4 className="font-bold text-lg">B.Tech (CS)</h4>
                       <span className="bg-indigo-100 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400 text-xs px-2 py-1 rounded font-bold">2020 - 2024</span>
                     </div>
                     <p className="text-slate-600 dark:text-slate-400 text-sm mb-2">Technocrats Institute of Technology Excellence, RGPV</p>
